@@ -1,0 +1,25 @@
+
+# Raw datasets
+dataset/raw/
+dataset/processed/
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Model weights
+models/
+*.pt
+*.onnx
+*.pth
+
+# Training outputs
+runs/
+outputs/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
